@@ -570,11 +570,6 @@
     "yt_id": "4PsmieslQZs"
   },
   {
-    "slug": "attacco-centrali",
-    "title": "Attacco Centrali",
-    "yt_id": "7j2Kr9Z4xj4"
-  },
-  {
     "slug": "belluno-attacco-12-zanotti",
     "title": "Belluno Attacco 12-Zanotti",
     "yt_id": "YBF0cElxl5s"
@@ -638,5 +633,10 @@
     "slug": "attacco-7-sette",
     "title": "Attacco 7-Sette",
     "yt_id": "_GSHBQVDOi0"
+  },
+  {
+    "slug": "attacco-centrali",
+    "title": "Attacco Centrali",
+    "yt_id": "vP0dKkGr4Tg"
   }
 ]
