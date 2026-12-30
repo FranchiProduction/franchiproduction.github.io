@@ -635,11 +635,6 @@
     "yt_id": "_GSHBQVDOi0"
   },
   {
-    "slug": "attacco-centrali",
-    "title": "Attacco Centrali",
-    "yt_id": "vP0dKkGr4Tg"
-  },
-  {
     "slug": "gioia-del-colle-attacco-17-ferri",
     "title": "Gioia Del Colle Attacco 17-Ferri",
     "yt_id": "pLqATuZu63A"
@@ -763,5 +758,10 @@
     "slug": "lagonegro-attacco-21-mouchlias",
     "title": "Lagonegro Attacco 21-Mouchlias",
     "yt_id": "DBv16-6aAzo"
+  },
+  {
+    "slug": "attacco-centrali",
+    "title": "Attacco Centrali",
+    "yt_id": "C7kjlPCISN4"
   }
 ]
